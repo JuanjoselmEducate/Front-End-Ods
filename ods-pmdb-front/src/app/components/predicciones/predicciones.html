@@ -1,0 +1,123 @@
+<main id="modulo-predicciones" class="modulo-predicciones">
+  <header class="header-predicciones">
+    <h1 class="titulo-principal">Predicciones Inteligentes</h1>
+    <p class="descripcion-principal">
+      An&aacute;lisis predictivo basado en datos hist&oacute;ricos para optimizar tu producci&oacute;n
+    </p>
+    <button id="btn-calculadora" class="btn-calculadora">
+      <span class="icono icono-calculadora">&#128425;</span>
+      Calculadora de Predicci&oacute;n
+    </button>
+  </header>
+
+  <section class="container-predicciones">
+    <article class="articulo-prediccion">
+      <header class="header articulo-predicciones">
+        <h2 class="titulo-tarjeta">
+          <span class="icono icono-cerebro">&#129504;</span>
+          Predicci&oacute;n de Demanda
+        </h2>
+        <p class="descripcion-articulo">Estimaci&oacute;n de demanda para los pr&oacute;ximos 3 meses</p>
+      </header>
+      <section class="lista-productos" id="lista-productos">
+        <article class="producto-prediccion" id="producto-prediccion">
+          <header class="header producto-header" id="producto-header">
+            <h3 class="producto-nombre" id="producto-nombre"></h3>
+            <p class="producto-valor" id="producto-valor"></p>
+          </header>
+          <progress value="" max="100" class="progress progress-producto" id="producto-progress"></progress>
+          <p class="producto-estadisticas" id="producto-estadistica"></p>
+        </article>
+      </section>
+    </article>
+    <article class="tarjeta-prediccion">
+      <header>
+        <h2 class="titulo-tarjeta">
+          <span class="icono icono-tendencia">&#128200;</span>
+          Optimizaci&oacute;n de Producci&oacute;n
+        </h2>
+        <p class="descripcion-tarjeta">Recomendaciones para evitar sobreproducci&oacute;n</p>
+      </header>
+      <section class="lista-recomendaciones">
+
+        <article class="recomendacion-item">
+          <span class="icono" id="recomendacion-icon"></span>
+            <h3 class="producto-nombre" id="producto-nombre"></h3>
+            <p class="producto-recomendacion" id="producto-recomendacion"></p>
+            <p class="producto-mensaje" id="producto-mensaje"></p>
+        </article>
+      </section>
+    </article>
+  </section>
+
+  <section id="calculadora-predicciones" class="container calculadora">
+    <article class="article-calculadora">
+      <header class="header article-calculadora">
+        <h2 class="titulo-tarjeta">Calculadora de Predicci&oacute;n Personalizada</h2>
+        <p class="descripcion-tarjeta">Ingresa tus datos para obtener predicciones espec&iacute;ficas</p>
+      </header>
+      <form id="formulario-prediccion" class="formulario-calculadora">
+          <label for="producto-select">Producto</label>
+          <select id="producto-select" required>
+            <option value="">Seleccionar producto</option>
+          </select>
+          <label for="periodo-tiempo">Per&iacute;odo de Predicci&oacute;n</label>
+          <select id="periodo-tiempo" required>
+            <option value="">Seleccionar per&iacute;odo</option>
+            <option value="1">1 Mes</option>
+            <option value="3">3 Meses</option>
+            <option value="6">6 Meses</option>
+            <option value="12">1 A&ntilde;o</option>
+          </select>
+          <label for="produccion-actual">Producci&oacute;n Actual (unidades/mes)</label>
+          <input id="produccion-actual" type="number" placeholder="0" required>
+          <label for="factor-estacional">Factor Estacional (%)</label>
+          <input id="factor-estacional" type="number" placeholder="0" min="-50" max="50">
+          <label for="crecimiento-mercado">Crecimiento del Mercado (%)</label>
+          <input id="crecimiento-mercado" type="number" placeholder="0" step="0.1">
+          <label for="nivel-inventario">Nivel de Inventario Actual</label>
+          <input id="nivel-inventario" type="number" placeholder="0">
+          <button id="btn-calcular" type="submit" class="btn-primario">Calcular Predicci&oacute;n</button>
+          <button id="btn-cancelar" type="button" class="btn-secundario">Cancelar</button>
+      </form>
+    </article>
+  </section>
+
+  <section id="container-analiticas" class="container-analiticas">
+
+    <article class="article-analitica tendencia">
+      <header class="header header-article-analitica">
+        <h2 class="titulo-tarjeta">Tendencias de Ventas</h2>
+      </header>
+      <ul class="lista-tendencias" id="lista-tendencias">
+        <li class="producto-tendencia" id="producto-tendencia"><p class="producto-nombre" id="producto-nombre"></p> <span class="valor-tendencia"></span></li>
+      </ul>
+    </article>
+
+    <article class="article-analitica sostenibilidad">
+      <header class="header header-article-sostenibilidad">
+        <h2 class="titulo-tarjeta">Impacto Sostenible</h2>
+      </header>
+      <ul class="lista-impacto">
+        <li class="elemento"><p class="elemento elemento-3-mes-atras" id="elemento-3-mes-atras"></p>
+          <span class="valor-tendencia" id="elemento-3-mes-atras-tendencia"></span></li>
+        <li class="elemento"><p class="elemento elemento-2-mes-atras" id="elemento-2-mes-atras"></p>
+          <span class="valor-tendencia" id="elemento-2-mes-atras-tendencia"></span></li>
+        <li class="elemento"><p class="elemento elemento-prediccion" id="elemento-prediccion"><p class="p elemento-prediccion" id="elemento-prediccion">
+          <strong>(Pred.)</strong></p> <span class="valor-tendencia prediccion"></span></li>
+      </ul>
+    </article>
+
+    <article class="article-analitica">
+      <header>
+        <h2 class="titulo-tarjeta">Alertas Predictivas</h2>
+      </header>
+      <ul class="lista-alertas">
+        <li class="alerta-item advertencia">&#9888;&#65039; </li>
+        <li class="alerta-item exito">&#9989; </li>
+        <li class="alerta-item info">&#128200; </li>
+      </ul>
+    </article>
+  </section>
+
+</main>

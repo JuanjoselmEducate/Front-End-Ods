@@ -1,0 +1,100 @@
+<main class="dashboard" id="dashboard">
+
+  <header class="dashboard dashboard-header header" id="dashboard-header">
+    <h2 class="titulo titulo-dashboard">Dashboard</h2>
+    <p class="p p-header-dashboard">Resumen de tu negocio y m&eacute;tricas de sostenibilidad</p>
+    <button type="button" class="button objetivos-ods" id="button-objetivos-ods">Ver Objetivos ODS</button>
+  </header>
+
+  <section class="container dashboard">
+    <article class="metrica elemento venta-mes">
+      <h2 class="titulo titulo-metrica-elemento">Ventas del Mes</h2>
+      <p class="metrica-indicador" id="metrica-venta-mes"></p>
+    </article>
+
+    <article class="metrica elemento produccion">
+      <h2 class="titulo titulo-metrica-elemento">Producci&oacute;n</h2>
+      <p class="metrica-indicador" id="metrica-produccion"></p>
+    </article>
+
+    <article class="metrica elemento pedidios">
+      <h2 class="titulo titulo-metrica-elemento">Pedidos</h2>
+      <p class="metrica-indicador" id="metrica-pedidos"></p>
+    </article>
+
+    <article class="metrica elemento eficiencia">
+      <h2 class="titulo titulo-metrica-elemento">Eficiencia</h2>
+      <p class="metrica-indicador" id="metrica-eficiencia"></p>
+    </article>
+  </section>
+
+  <section class="container resumen-financiero">
+    <header class="header resumen-financiero">
+      <span class="icon dolar">&#36;</span>
+      <h2 class="titulo titulo-resumen-financiero">Resumen Financiero</h2>
+      <p>Ingresos, gastos y rentabilidad del mes actual.</p>
+    </header>
+    <article class="financiero-data">
+      <div class="financiero-elemento">
+        <h3 class="titulo titulo-financiero-elemento">Ingresos</h3>
+        <p class="p financiero-elemento financiero-ingreso"></p>
+        <progress value="10" max="100"></progress>
+      </div>
+      <div class="financiero-elemento">
+        <h3 class="titulo financiero-elemento">Gastos</h3>
+        <p class="p financiero-elemento financiero-gastos"></p>
+        <progress value="10" max="100"></progress>
+      </div>
+      <div class="financiero-elemento">
+        <h3 class="titulo financiero-elemento">Ganancia Neta</h3>
+        <p class="p financiero-elemento financiero-ganancia-neta"></p>
+      </div>
+    </article>
+  </section>
+
+  <section class="container sostenibilidad">
+    <header class="header sostenibilidad-header">
+      <span class="icon hojita">&#127793;</span>
+      <h2 class="titulo titulo-metrica-elemento">M&eacute;tricas de Sostenibilidad</h2>
+      <p>Tu contribuci&oacute; al ODS 12</p>
+    </header>
+    <ul class="lista sostenibilidad">
+      <li class="elemento-lista">
+        <p class="icon resiclaje">&#9842;</p>
+        <h3 class="titulo titulo-metrica-elemento">Reducción de desperdicios</h3>
+        <progress value="25" max="100" class="progress sostenibilidad" id="progress-reduccion-desperdicios"></progress>
+      </li>
+      <li class="elemento-lista">
+        <p class="icon rayo">&#9889;</p>
+        <h3 class="titulo metrica-elemento">Eficiencia energ&eacute;tica</h3>
+        <progress value="35" max="100" class="progress sostenibilidad" id="progress-eficiencia-energetica"></progress>
+      </li>
+      <li class="ellemento-lista">
+        <p class="icon agua">&#x1F4A7; </p>
+        <h3 class="titulo metrica-elemento">Uso responsable de recursos</h3>
+        <progress value="45" max="100" class="progress sostenibilidad" id="progress-uso-responsable-recursos"></progress>
+      </li>
+    </ul>
+    <p class="meta-info">Meta ODS 12: Gestión sostenible y uso eficiente de recursos naturales</p>
+  </section>
+
+  <section class="container alertas">
+    <header class="header alertas">
+      <span class="icon alerta">&#9888;</span>
+      <h2 class="titulo titulo-alertas">Alertas</h2>
+    </header>
+    <ul class="lista alertas" id="lista-alertas">
+    </ul>
+  </section>
+
+  <section class="container recomendaciones-sostenibles">
+    <header>
+      <span class="icon hojita">&#127793;</span>
+      <h2 class="titulo titulo-metrica-elemento">Recomendaciones Sostenibles</h2>
+    </header>
+    <ul class="lista recomendaciones-sostenibles" id="lista-recomendaciones-sostenibles">
+    </ul>
+  </section>
+
+</main>
+
